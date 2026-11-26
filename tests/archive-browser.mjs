@@ -7,7 +7,7 @@ await page.goto(process.env.HUB_URL||'http://127.0.0.1:4173/harry-learning-hub/'
 await navigate(page,'Football Journalism');
 await page.getByRole('heading',{name:'Football',exact:true}).waitFor();
 assert.equal(await page.locator('.news-story').count(),10);
-assert.equal(await page.locator('.news-lead a').getAttribute('href'),'#football/hydration');
+assert.equal(await page.locator('.news-lead a').getAttribute('href'),'#football/leeds-tottenham');
 assert.equal(await page.locator('.news-lead img').count(),1);
 await page.locator('.news-story-link[href="#football/leeds-newcastle"]').click();
 await page.getByRole('heading',{name:'The Battering of the Geordies',exact:true}).waitFor();

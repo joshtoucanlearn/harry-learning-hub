@@ -418,6 +418,34 @@ export const archiveWriting: ArchiveWriting[] = [
       'Keep the match narrative. Check the scorers, timings and table position against a match source, then support the final judgement with evidence.',
     brief: 'The final-whistle report',
   },
+  {
+    id: 'bournemouth-leeds',
+    title: 'Trafford’s disaster class',
+    category: 'Match report',
+    date: '31 October 2026',
+    credit: 'Harry · lesson writing',
+    source: 'English session, November 2026',
+    excerpt:
+      "On a mild afternoon on the west coast of England, Leeds were good for the first 30 minutes until Trafford had the ball. He passed it straight to Evanilson who gobbled up the delightful 1v1 chance handed to him. Then the half time whistle blew and the fans and players could have a long think about that absolute disaster class of a performance.\n\n2nd half kicks off and we played awful to the point where I’d have my nan up front and put Steven Hawking in net because he would do a better job then Trafford. Worst 45 minutes of my 16 years of living and 12 years of supporting leeds.",
+    note: "Harry's own match report, in his original wording.",
+    challenge:
+      'Keep the voice. Check the setting and the scorers, then back the verdict on the keeper with two match moments.',
+    brief: 'The final-whistle report',
+  },
+  {
+    id: 'leeds-tottenham',
+    title: 'Trafford’s Redemption',
+    category: 'Match report',
+    date: '7 November 2026',
+    credit: 'Harry · lesson writing',
+    source: 'English session, November 2026',
+    excerpt:
+      "3 points at the outstanding fortress at Elland Road had Leeds fans bouncing on their seats, with Trafford proving that he’s not just a clown act on the weekends, and that he is actually capable of making decent saves. Throughout the game it was an end to end game because of the huge amount of chances from both sides, but Leeds were decisive when it mattered and held a solid 1-0 victory.\n\nLeeds look strong in the first half and carried that on in the 2nd half until daniel farke changed formation from a 3-4-3 to a 4 at the back,to a 4-5-1 which aloud leeds uniteds attackers to come on and dominate the pitch which led to an okafor goal to seal the win for leeds united at home. Last weekend, the Leeds no.1 had an absolute stinker in goal, but Trafford was the hero this time round, with a tremendous save near the end of the game which earnt the Leeds fans’ love again. With a gut-wrenching free-kick to Tottenham late in the game, the Leeds faithful braced themselves as the cross came in, which gave Trafford the chance to become Superman. A header met the cross beautifully, but Superman flew across goal to save the day. Thank you Trafford.\n\nOverall, it was a good game from Leeds United’s point of view. Leeds fans will be incredibly pleased with that performance, especially with the exceptional defending, whereas Tottenham will be hoping this doesn’t affect the players confidence and ruin their season.",
+    note: "Harry's own match report, in his original wording.",
+    challenge:
+      'Keep the Superman save. Split the formation change into its own sentence and check the goal and save against a match source.',
+    brief: 'The final-whistle report',
+  },
 ];
 export type Lesson = {
   date: string;

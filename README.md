@@ -4,7 +4,7 @@ Harry’s football and learning workspace:
 
 - **Review:** Maths recall cards, questions, worked feedback, retries and saved progress.
 - **Matchday:** score/event predictions, reasoning, actual-result comparison and statistics.
-- **Football Journalism:** a newspaper-style football page with its original illustrated Hydration lead, ten full pieces and plans, topic filters and individual article links. The October final version of The Battering of the Geordies is in Match reports.
+- **Football Journalism:** a newspaper-style football page with its original illustrated Hydration lead, twelve full pieces and plans, topic filters and individual article links. The October final version of The Battering of the Geordies and Harry's two November reports (Trafford’s disaster class, Trafford’s Redemption) are in Match reports. Both covers are the owner's own pictures (originals kept in `assets/news/_owner-originals/`; the disaster-class one is cropped to a wide frame).
 - **The Record:** six historical calls, separate result-evidence/reflection notes, and 26 lesson entries from Josh and Aaron.
 
 On first visit in a browser session, Harry's crest opens alone on the pixel sky, then moves into the home header (tap or any key skips; deep links skip it). Home has big tiles for Newspaper, Matchday, Review, The Record and his DARTY game project. The Menu opens every section. Teacher provides lesson prompts, notes, printable records and JSON backups.
@@ -95,7 +95,7 @@ Additional motion/fallback verification: `node tests/galaxy-browser.mjs`.
 
 Football Journalism uses hash links such as `#football/leeds-newcastle` so individual stories support browser back/forward, reloads and direct links on GitHub Pages. The front page offers Opinion, Analysis, Match reports and Match previews. Headlines and decks are editorial labels around preserved source text; The Battering of the Geordies keeps its supplied final title and date line. Provenance notes distinguish full pieces, predictions, shared paragraphs and plans. No article-entry UI remains. To add a piece, update `data/learning-history.ts`, `data/news-art.ts`, the editorial metadata in `components/journalism-library.tsx` and the audited text fixture.
 
-The original prominent galaxy remains visible across all pages, without an enclosing main panel. Individual reading cards protect contrast, with warm off-white text and amber actions. Every archive story has an original editorial illustration on its card and article page; prompts and provenance are recorded in `assets/NEWS-ART-SOURCE.md`. Hydration keeps its original artwork and lead position. The evolution article links to the analysed 1970 clip at 0:44 in a separate tab; no YouTube content is embedded or loaded by the newspaper.
+The original prominent galaxy remains visible across all pages, without an enclosing main panel. Individual reading cards protect contrast, with warm off-white text and amber actions. Every archive story has an original editorial illustration on its card and article page; prompts and provenance are recorded in `assets/NEWS-ART-SOURCE.md`. Hydration keeps its original artwork. Since 26 Nov the front page leads with Trafford’s Redemption, with Trafford’s disaster class and The Battering of the Geordies beside it (owner). The evolution article links to the analysed 1970 clip at 0:44 in a separate tab; no YouTube content is embedded or loaded by the newspaper.
 
 ### Toucan newspaper build and checks
 

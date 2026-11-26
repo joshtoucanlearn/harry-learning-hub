@@ -83,4 +83,18 @@ export const newsArt: Record<string, NewsArt> = {
     width: 1600,
     height: 900,
   },
+  'bournemouth-leeds': {
+    src: new URL('../assets/news/bournemouth-leeds.jpg', import.meta.url).href,
+    alt: 'A goalkeeper in clown face paint looks back over his shoulder across a misty bog',
+    caption: 'A keeper having a day to forget.',
+    width: 1024,
+    height: 576,
+  },
+  'leeds-tottenham': {
+    src: new URL('../assets/news/leeds-tottenham.jpg', import.meta.url).href,
+    alt: 'A goalkeeper in a red superhero cape flies across a floodlit stadium to reach the ball',
+    caption: 'Illustration of the late save.',
+    width: 1600,
+    height: 900,
+  },
 };

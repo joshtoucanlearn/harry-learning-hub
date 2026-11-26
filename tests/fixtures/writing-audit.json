@@ -50,6 +50,16 @@
       "sha256": "0987fdcfe7d38b6cff63245ae1fdc447965f365a72ec55ffd1fd5dc899ca5b7e",
       "paragraphs": 4,
       "credit": "Harry · lesson writing"
+    },
+    "bournemouth-leeds": {
+      "sha256": "4f0aba662976f9e649256c3bc24e969acdaff15e1dbba2f866f142e7609de86a",
+      "paragraphs": 2,
+      "credit": "Harry · lesson writing"
+    },
+    "leeds-tottenham": {
+      "sha256": "ff4b168a146d0de5a67de7230b02b87ba598720235dd0f081b0318bf5db87ebd",
+      "paragraphs": 3,
+      "credit": "Harry · lesson writing"
     }
   },
   "history": {

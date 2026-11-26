@@ -114,7 +114,7 @@ void test('full pieces have honest labels and the October final report metadata'
   assert(
     component.includes('Monday 14th of September · Leeds 4 – 1 Newcastle'),
   );
-  assert(component.includes("a.id === 'hydration'"));
+  assert(component.includes("a.id === 'leeds-tottenham'"));
 });
 
 void test('every complete newspaper story has an illustration on disk', () => {

@@ -13,6 +13,16 @@ const editorial: Record<
     deck: 'Monday 14th of September · Leeds 4 – 1 Newcastle',
     format: 'Match report',
   },
+  'bournemouth-leeds': {
+    section: 'Match reports',
+    deck: 'Saturday 31st of October · Bournemouth 2 – 0 Leeds',
+    format: 'Match report',
+  },
+  'leeds-tottenham': {
+    section: 'Match reports',
+    deck: 'Saturday 7th of November · Leeds 1 – 0 Tottenham',
+    format: 'Match report',
+  },
   hydration: {
     section: 'Opinion',
     deck: 'What happens to the tension when the game stops? Harry makes the case against mid-half hydration breaks.',
@@ -68,13 +78,16 @@ const sections = [
 ];
 const storyUrl = (id: string) => `#football/${id}`;
 type Story = (typeof archiveWriting)[number];
-const leadStory = archiveWriting.find((a) => a.id === 'hydration')!;
-const frontStories = ['leeds-newcastle', 'football-evolution'].map(
+const leadStory = archiveWriting.find((a) => a.id === 'leeds-tottenham')!;
+const frontStories = ['bournemouth-leeds', 'leeds-newcastle'].map(
   (id) => archiveWriting.find((a) => a.id === id)!,
 );
 const offFront = (section: string) =>
   archiveWriting.filter(
-    (a) => editorial[a.id].section === section && !frontStories.includes(a),
+    (a) =>
+      editorial[a.id].section === section &&
+      a !== leadStory &&
+      !frontStories.includes(a),
   );
 
 function StoryCard({ story, lead = false }: { story: Story; lead?: boolean }) {
@@ -213,7 +226,7 @@ export function JournalismLibrary({ articleId }: { articleId: string | null }) {
         </div>
         <div className="news-edition">
           <strong>Harry’s press box</strong>
-          <span>From the archive · May–October 2026</span>
+          <span>From the archive · May–November 2026</span>
         </div>
       </header>
       <div
