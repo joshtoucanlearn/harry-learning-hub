@@ -2418,6 +2418,46 @@ textarea::placeholder {
   display: flex;
   flex-direction: column;
 }
+/* Owner, 30 Nov: links to more stories fill the lead's spare space. */
+.news-lead {
+  display: flex;
+  flex-direction: column;
+}
+.news-lead .news-story-link {
+  height: auto;
+}
+.news-lead-more {
+  list-style: none;
+  margin: auto 24px 22px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 22px;
+  border-top: 1px solid #73808b;
+}
+.news-lead-more li {
+  border-bottom: 1px solid #34424e;
+}
+.news-lead-more a {
+  display: block;
+  padding: 12px 0 13px;
+  color: var(--ink);
+  text-decoration: none;
+  font:
+    600 1.05rem/1.25 Georgia,
+    'Times New Roman',
+    serif;
+  letter-spacing: -0.01em;
+}
+.news-lead-more .news-kicker {
+  display: block;
+  margin-bottom: 4px;
+}
+.news-lead-more a:hover {
+  color: #f1d49e;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 .news-cover {
   display: block;
   width: 100%;
@@ -2645,6 +2685,9 @@ textarea::placeholder {
   }
   .news-lead .news-story-copy {
     padding: 20px;
+  }
+  .news-lead-more {
+    margin: 0 20px 18px;
   }
   .news-lead h2 {
     font-size: 2.3rem;

@@ -82,6 +82,10 @@ const leadStory = archiveWriting.find((a) => a.id === 'leeds-tottenham')!;
 const frontStories = ['bournemouth-leeds', 'leeds-newcastle'].map(
   (id) => archiveWriting.find((a) => a.id === id)!,
 );
+// Owner, 30 Nov: like the Guardian, the lead's spare space links to more stories.
+const leadMore = ['hydration', 'leeds-analysis', 'football-evolution', 'england-world-cup'].map(
+  (id) => archiveWriting.find((a) => a.id === id)!,
+);
 const offFront = (section: string) =>
   archiveWriting.filter(
     (a) =>
@@ -90,7 +94,15 @@ const offFront = (section: string) =>
       !frontStories.includes(a),
   );
 
-function StoryCard({ story, lead = false }: { story: Story; lead?: boolean }) {
+function StoryCard({
+  story,
+  lead = false,
+  more,
+}: {
+  story: Story;
+  lead?: boolean;
+  more?: Story[];
+}) {
   const detail = editorial[story.id];
   const art = newsArt[story.id];
   return (
@@ -113,6 +125,18 @@ function StoryCard({ story, lead = false }: { story: Story; lead?: boolean }) {
           <p>{detail.deck}</p>
         </div>
       </a>
+      {more && (
+        <ul className="news-lead-more" aria-label="More stories">
+          {more.map((s) => (
+            <li key={s.id}>
+              <a href={storyUrl(s.id)}>
+                <span className="news-kicker">{editorial[s.id].format}</span>
+                {s.title}
+              </a>
+            </li>
+          ))}
+        </ul>
+      )}
     </article>
   );
 }
@@ -248,7 +272,7 @@ export function JournalismLibrary({ articleId }: { articleId: string | null }) {
       {section === 'All stories' ? (
         <>
           <div className="news-front">
-            <StoryCard story={leadStory} lead />
+            <StoryCard story={leadStory} lead more={leadMore} />
             <div className="news-side-stories">
               {frontStories.map((a) => (
                 <StoryCard key={a.id} story={a} />
